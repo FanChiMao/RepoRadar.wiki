@@ -2,6 +2,8 @@
 - [ ] 即便關閉應用程式, AI 排程設定的時間依樣能觸發  
 - [ ] 右下角 AI 助手的範例按鈕點擊後 應不要立刻送出, 讓行為更一致
 - [ ] API Key expose issue, 考慮加密
+- [ ] Lint check 
+- [ ] CI 加入 lint / unit tests
 
 
 # Known Issues
